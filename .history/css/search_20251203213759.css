@@ -1,0 +1,23 @@
+html{
+    font-size: 63.25%;
+}
+header{
+    background-color: #D2E5EA;
+    height: 105px;
+    text-align: center;
+    h1{
+        padding-top: 50px;
+        font-size: 3.2rem;
+        color: #395C78;
+        font-family: "Ro GSan Serif Std",sans-serif;
+    }
+}
+main{
+    text-align: center;
+    h2{
+        
+        font-size: 2.0rem;
+        color: #395C78;
+        font-family: "Ro GSan Serif Std",sans-serif;
+    }
+}

@@ -1,0 +1,49 @@
+html{
+    font-size: 63.25%;
+}
+header{
+    background-color: #D2E5EA;
+    height: 105px;
+    text-align: center;
+    h1{
+    padding-top: 50px;
+    }
+}
+main{
+    margin: 20px;
+    .search-box{
+        margin: 0 auto;
+        height: 59px;
+        width: 311px;
+        border-radius: 39px;
+        background-color: #EFEFEF;
+        display: flex;
+        align-items: center;
+        padding: 16px 26px;
+        gap: 11px;
+        img{
+            width: 22px;
+            height: 26px;
+        }
+        input::placeholder{
+            font-size: 1.5rem;
+            color: #395C78;
+        }
+    }
+    .shop-box{
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        border: 1px solid #395C78;
+        border-radius: 39px;
+        p{
+            font-size: 2rem;
+            color: #395C78;
+            font-family: "Ro GSan Serif Std",sans-serif;
+        }
+        .arrow{
+            padding-left: 84px;
+        }
+    }
+
+}

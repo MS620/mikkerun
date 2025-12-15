@@ -1,0 +1,19 @@
+html{
+    font-size: 63.25%;
+}
+header{
+    background-color: #D2E5EA;
+    height: 105px;
+    text-align: center;
+    h1{
+    padding-top: 50px;
+    }
+}
+main{
+    .search{
+        height: 59px;
+        width: 311;
+        background-color: #EFEFEF;
+        
+    }
+}
